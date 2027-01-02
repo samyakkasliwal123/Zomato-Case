@@ -1,6 +1,6 @@
 # Zomato: Raising Monthly Order Frequency for Working Professionals
 
-> **Product management case study** · PMx (The Product Management Expedition), E-Cell IIT Guwahati · Team ProdHives
+> **Product management case study** · PMx (The Product Management Expedition), E-Cell IIT Guwahati · Team project · Samyak Kasliwal
 
 **Problem statement:** Zomato wants to increase the **average number of orders per user per month**, focused on daily use cases for working professionals who don't have time to cook.
 
